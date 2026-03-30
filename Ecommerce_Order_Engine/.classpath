@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="Ecommerce_Order_Engine/Ecommerce_Order_Engine/src"/>
+	<classpathentry kind="output" path="Ecommerce_Order_Engine/Ecommerce_Order_Engine/out"/>
+</classpath>
